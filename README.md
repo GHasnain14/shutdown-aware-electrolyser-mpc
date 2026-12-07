@@ -1,6 +1,6 @@
 # Shutdown-Aware MPC for an Off-Grid Alkaline Electrolyser Plant
 
-Simulation code for the paper **"Shutdown-Aware Model Predictive Control for a Multi-Stack Alkaline Electrolyser Plant"** (IEEE-format draft, Dec 2026).
+Simulation code for the paper **"Shutdown-Aware Model Predictive Control for a Multi-Stack Alkaline Electrolyser Plant"** .
 
 Alkaline electrolysers running directly on wind and solar get shut down many times a year when power drops below the minimum load. In bipolar stacks each shutdown lets reverse currents damage the electrodes, but the size of that damage per event is **not known for commercial stacks**. This project builds a mixed-integer MPC (**SA-MPC**) that decides every hour how many stacks run, stand by under a weak protective current, or stop, plus stack power and battery power. It prices hydrogen, steady degradation and a per-shutdown damage term.
 
@@ -101,7 +101,7 @@ Each annual MPC run is 8,760 mixed-integer solves (about 0.08 s per step accordi
 Paper under preparation. Citation details will be added here.
 
 ```
-Authors: <add>
+Authors: Ghulam Hasnain
 Title:   Shutdown-Aware Model Predictive Control for a Multi-Stack
          Alkaline Electrolyser Plant
 Year:    2026 (draft)
